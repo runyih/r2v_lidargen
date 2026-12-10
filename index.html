@@ -19,6 +19,10 @@
 <a class="resource" href="https://arxiv.org/abs/2612.14275" target="_blank" rel="noopener"><img class="resource-icon" src="assets/icons/arxiv.svg" width="16" height="16" alt="">arXiv</a>
 <button type="button" disabled title="Code has not been released" aria-label="Code — not yet released"><img class="resource-icon" src="assets/icons/github.svg" width="16" height="16" alt="">Code</button>
 </div>
+<section id="demo" aria-labelledby="demo-title">
+<h2 id="demo-title">Demo</h2>
+<video controls playsinline preload="metadata" poster="assets/demo-poster.jpg" aria-label="R2V-LiDARGen demo showing conditions, vehicle-side ground truth and generated LiDAR"><source src="assets/demo.mp4" type="video/mp4">Your browser does not support video. <a href="assets/demo.mp4">Download the video</a>.</video>
+</section>
 <figure class="teaser"><a href="assets/fig1-r2v_lidargen_overview.png" target="_blank" rel="noopener"><img src="assets/fig1-r2v_lidargen_overview.png" alt="Roadside observation and generated LiDAR from four target-vehicle viewpoints." fetchpriority="high"></a><figcaption><strong>Fig. 1. Illustration of roadside-to-vehicle LiDAR generation.</strong> The center panel shows a roadside LiDAR observation of an intersection, with four target vehicles highlighted by colored boxes. The surrounding panels show the corresponding generated target-vehicle LiDAR observations from these four vehicle viewpoints.</figcaption></figure>
 </header>
 <section id="abstract" class="text-section"><h2>Abstract</h2>
@@ -28,7 +32,7 @@
 <a class="figure-link" href="assets/fig2-framework.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/fig2-framework.png" alt="Geometry-aware projector, P2C latent adapter, and vehicle-prior LiDAR generator architecture."></a></section>
 <section id="qualitative"><h2>Qualitative Visualization</h2>
 <a class="figure-link" href="assets/fig3-qualitative_results.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/fig3-qualitative_results.png" alt="GT, RS2AD-LiDAR, RangeLDM, and our results, with enlarged local structures."></a>
-<video controls playsinline preload="metadata" poster="assets/results-poster.jpg" aria-label="Supplementary video showing conditions, vehicle-side ground truth and generated LiDAR"><source src="assets/results.mp4" type="video/mp4">Your browser does not support video. <a href="assets/results.mp4">Download the video</a>.</video></section>
+</section>
 <section id="citation" class="text-section"><h2>BibTeX</h2><pre><code>@misc{huang2026r2vlidargen,
   title={R2V-LiDARGen: Cross-Embodiment LiDAR Generation
          from Roadside Infrastructure to Vehicles},
