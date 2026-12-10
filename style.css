@@ -2,6 +2,6 @@
 :root .actions .resource{display:inline-flex;align-items:center;gap:9px;border-radius:24px;background:#363636;color:#fff;font-size:16px;font-weight:500;padding:10px 20px;text-decoration:none}
 .resource svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .actions .resource:hover{background:#505050}
-#demo{padding:0 0 36px}
+#demo{padding:36px 0 0}
 #demo video{border-radius:4px}
 .actions .resource-icon{display:block;width:16px;height:16px;flex:none;filter:brightness(0) invert(1)}
